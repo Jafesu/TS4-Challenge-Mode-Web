@@ -22,6 +22,14 @@ export default function CommunityPage() {
               <p style={{ color: 'var(--color-text-muted)' }}>The best place to chat with other players, get installation help, and follow daily updates.</p>
             </a>
             
+            <a href="https://patreon.com/challengemode?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink" target="_blank" rel="noopener noreferrer" className="glass-card" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', textDecoration: 'none', transition: 'all 0.3s ease' }}>
+              <div style={{ width: '60px', height: '60px', background: 'rgba(255, 66, 77, 0.1)', color: '#FF424D', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem', marginBottom: '16px' }}>
+                💖
+              </div>
+              <h3 style={{ color: '#FFFFFF', marginBottom: '8px' }}>Support on Patreon</h3>
+              <p style={{ color: 'var(--color-text-muted)' }}>Help maintain the framework and get early access to upcoming modules by supporting the project.</p>
+            </a>
+            
             <div className="glass-card" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
               <div style={{ width: '60px', height: '60px', background: 'rgba(234, 179, 8, 0.1)', color: '#FCD34D', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem', marginBottom: '16px' }}>
                 🐛

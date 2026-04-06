@@ -32,6 +32,7 @@ export default function Footer() {
             <h4 className="footer-title">Community</h4>
             <ul className="footer-links">
               <li><a href="https://discord.gg/g9qHDsHzrR" target="_blank" rel="noopener noreferrer">Discord Server</a></li>
+              <li><a href="https://patreon.com/challengemode?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink" target="_blank" rel="noopener noreferrer">Support on Patreon</a></li>
               <li><Link href="/community">Join Testing</Link></li>
               <li><a href="#">Report a Bug</a></li>
             </ul>

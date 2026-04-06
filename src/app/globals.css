@@ -213,7 +213,7 @@ a:hover {
 }
 
 .header-logo img {
-  height: 40px;
+  height: 56px;
   width: auto;
 }
 
@@ -378,6 +378,8 @@ a:hover {
   h1 { font-size: 2.5rem !important; }
   h2 { font-size: 2rem !important; }
   h3 { font-size: 1.5rem !important; }
+  
+  .header-logo img { height: 40px !important; }
   
   .grid-2, .grid-3 { grid-template-columns: 1fr !important; }
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
