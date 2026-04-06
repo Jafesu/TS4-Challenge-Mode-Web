@@ -383,7 +383,9 @@ a:hover {
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   
   .mobile-menu-btn {
-    display: block;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
   }
   
   .nav-links {

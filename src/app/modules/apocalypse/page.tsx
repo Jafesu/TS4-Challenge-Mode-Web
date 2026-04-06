@@ -4,7 +4,7 @@ export default function ApocalypseModulePage() {
   return (
     <>
       <section className="section-padding" style={{ position: 'relative', overflow: 'hidden', paddingBottom: '60px' }}>
-        <div style={{ position: 'absolute', inset: '0', background: 'url(/apocalypse_bg.jpg) center/cover', opacity: '0.1', zIndex: '-1' }}></div>
+        <div style={{ position: 'absolute', inset: '0', background: 'radial-gradient(circle at 10% 20%, rgba(234, 179, 8, 0.1) 0%, transparent 80%)', zIndex: '-1' }}></div>
         <div className="container" style={{ paddingTop: '60px' }}>
           <Link href="/modules" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', marginBottom: '32px', fontSize: '0.9rem', color: 'var(--color-text-muted)' }}>
             ← Back to Modules
