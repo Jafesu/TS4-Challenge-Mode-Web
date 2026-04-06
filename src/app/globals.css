@@ -360,12 +360,57 @@ a:hover {
   color: var(--color-apoc-accent);
 }
 
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  font-size: 1.5rem;
+  color: var(--color-text-main);
+  cursor: pointer;
+  user-select: none;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
-  .hero-title { font-size: 3rem; }
-  .grid-2, .grid-3 { grid-template-columns: 1fr; }
-  .nav-links { display: none; }
-  /* mobile menu can be added later */
+  .hero-title { font-size: 2.5rem !important; }
+  h1 { font-size: 2.5rem !important; }
+  h2 { font-size: 2rem !important; }
+  h3 { font-size: 1.5rem !important; }
+  
+  .grid-2, .grid-3 { grid-template-columns: 1fr !important; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  
+  .mobile-menu-btn {
+    display: block;
+  }
+  
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: var(--color-dark);
+    padding: 24px;
+    gap: 20px;
+    border-bottom: 1px solid var(--glass-border);
+    align-items: flex-start;
+  }
+  
+  .nav-links.open {
+    display: flex;
+  }
+  
+  /* Make inline flex rows stack on mobile */
+  .flex-responsive {
+    flex-direction: column !important;
+    gap: 32px !important;
+  }
+  .flex-responsive > div {
+    width: 100% !important;
+  }
+  
+  .section-padding { padding: 60px 0; }
 }
 
 /* Animations */

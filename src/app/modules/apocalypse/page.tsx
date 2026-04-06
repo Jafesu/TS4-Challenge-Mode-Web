@@ -19,7 +19,7 @@ export default function ApocalypseModulePage() {
               </p>
               
               <div className="glass-card theme-apoc margin-bottom-lg" style={{ padding: '24px', background: 'rgba(20, 34, 46, 0.8)' }}>
-                <div style={{ display: 'flex', gap: '24px', marginBottom: '16px', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '16px' }}>
+                <div style={{ display: 'flex', gap: '24px', flexWrap: 'wrap', marginBottom: '16px', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '16px' }}>
                   <div>
                     <span style={{ display: 'block', fontSize: '0.8rem', color: 'var(--color-text-muted)', textTransform: 'uppercase' }}>Status</span>
                     <span style={{ fontWeight: '600', color: 'var(--color-apoc-accent)' }}>In Development</span>

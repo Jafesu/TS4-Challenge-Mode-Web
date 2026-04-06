@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <div className="container" style={{ display: 'flex', alignItems: 'center', gap: '60px' }}>
+        <div className="container flex-responsive" style={{ display: 'flex', alignItems: 'center', gap: '60px' }}>
           <div className="hero-content animate-fade-in">
             <div className="badge badge-outline margin-bottom-sm">Challenge Mode Framework</div>
             <h1 className="hero-title">
